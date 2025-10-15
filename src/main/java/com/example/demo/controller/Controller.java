@@ -9,7 +9,7 @@ public class Controller {
 	@GetMapping("/hello")
 	public String view()
 	{
-		return "HI WELCOME TO DEPLOYING SPRINGBOOT APP USING EC2";
+		return "HI WELCOME TO DEPLOYING SPRINGBOOT APP USING EC2 FROM STS";
 	}
 
 }
